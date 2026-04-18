@@ -1,0 +1,12 @@
+# 📚 写作系统图书馆索引 (Library Index)
+
+- ✅ **作家创意手册-杰克•赫弗伦.pdf** (Extracted 45 insights)
+- ✅ **写作提高一点点-玛丽-凯特•麦基.pdf** (Extracted 51 insights)
+- ✅ **写作是门手艺-刘军强_1.pdf** (Extracted 49 insights)
+- ✅ **写作的诞生-多萝西娅·布兰德_1.pdf** (Extracted 40 insights)
+- ✅ **写作这门手艺-约翰·麦克菲.pdf** (Extracted 47 insights)
+- ✅ **写好前五十页-杰夫·格尔克.pdf** (Extracted 40 insights)
+- ✅ **刻意练习-安德斯·艾利克森.pdf** (Extracted 75 insights)
+- ✅ **唤醒创作力-朱莉娅梅伦.pdf** (Extracted 53 insights)
+- ✅ **风格感觉-史蒂芬·平克.pdf** (Extracted 57 insights)
+- ✅ **风格练习-雷蒙·格诺.pdf** (Extracted 11 insights)

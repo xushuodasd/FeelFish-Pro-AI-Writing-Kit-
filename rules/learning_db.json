@@ -1,0 +1,57 @@
+{
+    "version": 1.0,
+    "sample_count": 4,
+    "stats": {
+        "avg_len": 25.14154365519793,
+        "std_dev": 22.00867511575493,
+        "dialogue_ratio": 0.33011807075581434,
+        "punc_ratio": {
+            "，": 57.70716666200723,
+            "。": 24.523826481988106,
+            "…": 4.692723565823369,
+            "！": 6.4512780376109,
+            "？": 7.44358586940286,
+            "：": 5.2559134330154755
+        },
+        "sensory_scores": {
+            "visual": 9.798336515828428,
+            "auditory": 8.467266548021833,
+            "tactile": 2.130737886157191,
+            "olfactory": 0.9800167087684581
+        }
+    },
+    "history": [
+        {
+            "date": "2025-12-25 17:03:43",
+            "source": "tools/sample_qimao.txt",
+            "summary": {
+                "avg_len": 21.7,
+                "dialogue": 0.46
+            }
+        },
+        {
+            "date": "2025-12-25 17:06:32",
+            "source": "https://www.qimao.com/shuku/195958/",
+            "summary": {
+                "avg_len": 28.0,
+                "dialogue": 0.17
+            }
+        },
+        {
+            "date": "2025-12-25 17:06:35",
+            "source": "https://www.qimao.com/shuku/1834789/",
+            "summary": {
+                "avg_len": 24.2,
+                "dialogue": 0.43
+            }
+        },
+        {
+            "date": "2025-12-25 17:06:39",
+            "source": "https://www.qimao.com/shuku/1809361/",
+            "summary": {
+                "avg_len": 26.7,
+                "dialogue": 0.27
+            }
+        }
+    ]
+}

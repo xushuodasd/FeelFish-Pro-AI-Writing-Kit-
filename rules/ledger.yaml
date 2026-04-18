@@ -1,0 +1,81 @@
+# 全局资产与人员台账 (Global Asset Ledger)
+# 这是一个机器可读的数据库，用于精确追踪"物品所有权"与"势力花名册"。
+# 禁止手动删除条目，物品损毁/人员死亡请修改 status 字段。
+
+version: 1.0
+last_updated: "2025-12-25"
+
+# ==========================================
+# 写作进度追踪 (Writing Progress)
+# 记录当前写作项目进度和状态
+# ==========================================
+writing_progress:
+  current_project: "道诡：我在精神病院修仙"
+  current_volume: 1
+  current_chapter: 0
+  total_chapters: 50
+  status: "framework_complete"
+  last_action: "删除所有小说章节内容，保留完整框架体系"
+  
+# ==========================================
+# 物品流转追踪 (Item Ownership)
+# 记录核心道具（神器/信物/稀有材料）的当前持有者与状态。
+# ==========================================
+currency:
+  - owner: "李火旺"
+    amount: 1
+    unit: "白色陶瓷心脏"
+    last_updated: "第2章结尾"
+    history: ["第1章：首次出现在道观","第2章：主角获得控制权"]
+
+items:
+  - name: "白色陶瓷心脏"
+    owner: "已破碎，释放心素群体"
+    type: "神秘道具"
+    status: "已销毁"
+    description: "第4章破碎，释放被囚禁的心素意识，主角成为新容器"
+    first_appeared: "第1章"
+    current_location: "地下室，已破碎"
+    transformation: "第3章：转化为水晶心脏；第4章：破碎释放心素群体"
+  - name: "药丸"
+    owner: "精神病院"
+    type: "神秘药物"
+    status: "已分析"
+    description: "表面有人脸纹路，实际是囚禁神的牢笼，压制心素能力"
+    first_appeared: "第3章"
+    current_location: "被主角识破，未服用"
+
+# ==========================================
+# 势力人员名册 (Faction Roster)
+# 记录各势力已知人员及其生死状态。
+# ==========================================
+factions:
+  - name: "坐忘道"
+    status: "敌对/保护者双重身份"
+    members:
+      - name: "无脸道人"
+        role: "追杀者/保护者"
+        status: "身份复杂"
+        first_appeared: "第1章"
+      - name: "医生/护士"
+        role: "渗透者/守护者"
+        status: "双重身份"
+        first_appeared: "第1章"
+  - name: "心素群体"
+    status: "盟友"
+    members:
+      - name: "地下室老人"
+        role: "引导者"
+        status: "觉醒"
+        first_appeared: "第3章"
+      - name: "其他被囚禁者"
+        role: "同类心素"
+        status: "等待觉醒"
+        first_appeared: "第3章"
+  - name: "精神病院"
+    status: "中立"
+    members:
+      - name: "402号病人(李火旺)"
+        role: "主角"
+        status: "觉醒"
+        first_appeared: "第1章"
