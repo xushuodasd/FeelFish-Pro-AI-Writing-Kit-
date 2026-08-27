@@ -1,3 +1,5 @@
+
+
 # 🚀 FeelFish Pro (AI Writing Kit V1.4)
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
@@ -40,6 +42,7 @@ FeelFish Pro is a high-performance, AI-native writing system designed for profes
 ├── rules/                # The Brain: Protocols & Knowledge Bases
 │   ├── Custom_Style_Profile.md # Dynamic style config
 │   ├── lexicon_db.json         # Learned vocabulary DB
+│   ├── learning_db.json        # Style sample statistics DB
 │   └── 剧情大纲.md              # Plot outlines
 ├── help/                 # The Library: Writing guides & de-scenting rules
 └── chapters/             # The Archive: Generated content (ignored by git)
